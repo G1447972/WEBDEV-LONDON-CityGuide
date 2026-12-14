@@ -1,0 +1,92 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Explore London's best attractions and landmarks.">
+    <title>Attractions | Discover London</title>
+    <link rel="stylesheet" href="styles/style.css">
+    <script src="js/script.js" defer></script>
+</head>
+<body>
+
+
+<header class="site-header">
+    <a href="index.html" class="logo">
+        Discover<span>London.</span>
+    </a>
+
+    <button
+        class="menu-toggle"
+        id="menu-toggle"
+        aria-label="Open navigation menu"
+        aria-expanded="false"
+        aria-controls="main-navigation">
+        <span></span>
+        <span></span>
+        <span></span>
+    </button>
+
+    <nav id="main-navigation"
+         class="main-navigation"
+         aria-label="Main navigation">
+
+        <ul class="nav-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="attractions.html">Attractions</a></li>
+            <li><a href="about.html">About</a></li>
+            <li>
+                <a href="favourites.html">
+                    My Places
+                    <span id="favourite-count">0</span>
+                </a>
+            </li>
+            <li><a href="contact.html">Contact</a></li>
+        </ul>
+
+    </nav>
+</header>
+
+
+<main>
+    <section class="page-banner">
+        <p class="eyebrow">FIND YOUR NEXT EXPERIENCE</p>
+        <h1>Explore London</h1>
+        <p>Find the places that make London unforgettable.</p>
+    </section>
+
+    <section class="section">
+        <div class="search-area">
+            <label for="search-input">Search attractions</label>
+            <input type="search" id="search-input"
+                   placeholder="Search by attraction or keyword...">
+
+            <label for="category-filter">Filter by category</label>
+            <select id="category-filter">
+                <option value="all">All Categories</option>
+                <option value="landmark">Landmarks</option>
+                <option value="museum">Museums</option>
+                <option value="park">Parks</option>
+                <option value="shopping">Shopping</option>
+            </select>
+        </div>
+
+        <p id="results-count" aria-live="polite"></p>
+
+        <div id="attractions-container" class="attraction-grid"></div>
+    </section>
+
+    <dialog id="details-dialog" class="details-dialog">
+        <button id="close-details" class="close-btn"
+                aria-label="Close attraction details">×</button>
+        <div id="details-content"></div>
+    </dialog>
+</main>
+
+<footer class="footer">
+    <p>© 2026 Discover London. All rights reserved.</p>
+</footer>
+
+</body>
+</html>

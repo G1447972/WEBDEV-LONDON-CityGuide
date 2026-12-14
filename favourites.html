@@ -1,0 +1,80 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="View your saved London attractions.">
+    <title>My Places | Discover London</title>
+    <link rel="stylesheet" href="styles/style.css">
+    <script src="js/script.js" defer></script>
+</head>
+<body>
+
+
+<header class="site-header">
+    <a href="index.html" class="logo">
+        Discover<span>London.</span>
+    </a>
+
+    <button
+        class="menu-toggle"
+        id="menu-toggle"
+        aria-label="Open navigation menu"
+        aria-expanded="false"
+        aria-controls="main-navigation">
+        <span></span>
+        <span></span>
+        <span></span>
+    </button>
+
+    <nav id="main-navigation"
+         class="main-navigation"
+         aria-label="Main navigation">
+
+        <ul class="nav-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="attractions.html">Attractions</a></li>
+            <li><a href="about.html">About</a></li>
+            <li>
+                <a href="favourites.html">
+                    My Places
+                    <span id="favourite-count">0</span>
+                </a>
+            </li>
+            <li><a href="contact.html">Contact</a></li>
+        </ul>
+
+    </nav>
+</header>
+
+
+<main>
+    <section class="page-banner">
+        <p class="eyebrow">YOUR PERSONAL COLLECTION</p>
+        <h1>My Places</h1>
+        <p>Keep your favourite London destinations together.</p>
+    </section>
+
+    <section class="section">
+        <div class="section-heading">
+            <h2>Your saved attractions</h2>
+            <p id="favourites-total" aria-live="polite">
+                You have saved 0 attractions.
+            </p>
+        </div>
+
+        <div id="favourites-container" class="attraction-grid"></div>
+
+        <div class="center">
+            <a href="attractions.html" class="btn">Discover More Places</a>
+        </div>
+    </section>
+</main>
+
+<footer class="footer">
+    <p>© 2026 Discover London.</p>
+</footer>
+
+</body>
+</html>

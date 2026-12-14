@@ -1,0 +1,99 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Discover London. Explore famous attractions, historic landmarks, parks and cultural destinations.">
+    <title>Discover London | Your City Guide</title>
+    <link rel="stylesheet" href="styles/style.css">
+    <script src="js/script.js" defer></script>
+</head>
+<body>
+
+
+<header class="site-header">
+    <a href="index.html" class="logo">
+        Discover<span>London.</span>
+    </a>
+
+    <button
+        class="menu-toggle"
+        id="menu-toggle"
+        aria-label="Open navigation menu"
+        aria-expanded="false"
+        aria-controls="main-navigation">
+        <span></span>
+        <span></span>
+        <span></span>
+    </button>
+
+    <nav id="main-navigation"
+         class="main-navigation"
+         aria-label="Main navigation">
+
+        <ul class="nav-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="attractions.html">Attractions</a></li>
+            <li><a href="about.html">About</a></li>
+            <li>
+                <a href="favourites.html">
+                    My Places
+                    <span id="favourite-count">0</span>
+                </a>
+            </li>
+            <li><a href="contact.html">Contact</a></li>
+        </ul>
+
+    </nav>
+</header>
+
+
+<main>
+    <section class="hero">
+        <div class="hero-content">
+            <p class="eyebrow">EXPLORE THE CAPITAL</p>
+            <h1>Discover the magic of London.</h1>
+            <p>
+                From historic landmarks to beautiful parks,
+                discover unforgettable experiences in one of
+                the world's most exciting cities.
+            </p>
+            <a href="attractions.html" class="btn">Explore Attractions</a>
+        </div>
+    </section>
+
+    <section class="section">
+        <div class="section-heading">
+            <p class="eyebrow">EXPLORE THE CITY</p>
+            <h2>Popular attractions</h2>
+            <p>Discover some of London's most iconic places.</p>
+        </div>
+
+        <div id="featured-attractions" class="attraction-grid"></div>
+
+        <div class="center">
+            <a href="attractions.html" class="btn">View All Attractions</a>
+        </div>
+    </section>
+
+    <section class="highlight-section">
+        <div>
+            <p class="eyebrow">YOUR LONDON ADVENTURE</p>
+            <h2>One city. Endless experiences.</h2>
+            <p>
+                Explore royal history, world-famous museums,
+                green spaces and exciting shopping destinations.
+            </p>
+            <a href="about.html" class="btn btn-light">Discover London</a>
+        </div>
+    </section>
+</main>
+
+<footer class="footer">
+    <p>© 2026 Discover London. Student Web Development Project.</p>
+    <p>Explore London. Create memories.</p>
+</footer>
+
+</body>
+</html>
